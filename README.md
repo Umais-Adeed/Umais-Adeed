@@ -38,21 +38,6 @@
   If they disagree, I want a test that settles it.
 </p>
 
-<details>
-<summary>Meet the eight members of the council</summary>
-
-<ul>
-  <li><strong>Claude</strong> · <em>First Knight</em><br>Break the spec into independent tasks.</li>
-  <li><strong>Codex</strong> · <em>Master Smith</em><br>Write the patch and run the tests.</li>
-  <li><strong>ChatGPT</strong> · <em>Strategist</em><br>Compare designs and question assumptions.</li>
-  <li><strong>Gemini</strong> · <em>Archivist</em><br>Trace decisions through the code and docs.</li>
-  <li><strong>Grok</strong> · <em>Inquisitor</em><br>Find counterexamples and edge cases.</li>
-  <li><strong>OpenCode</strong> · <em>Artificer</em><br>Try a second implementation.</li>
-  <li><strong>Meta AI</strong> · <em>Scout</em><br>Look for alternatives the council missed.</li>
-  <li><strong>Antigravity</strong> · <em>Alchemist</em><br>Prototype a change and check it in the browser.</li>
-</ul>
-</details>
-
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/knight/still/campaign.svg">
