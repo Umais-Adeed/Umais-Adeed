@@ -27,7 +27,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/knight/still/order.svg">
-    <img src="assets/knight/order.svg" width="100%" alt="Umais commands the Round Table. Eight shields light up in pairs as the agents receive orders and report back.">
+    <img src="assets/knight/order.svg" width="100%" alt="Umais commands the Round Table. Seven shields light up in sequence as the agents receive orders and report back.">
   </picture>
 </p>
 
